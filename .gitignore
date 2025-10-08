@@ -1,0 +1,2 @@
+# Ignore sensitive deployment configuration
+deploy_config.sh
