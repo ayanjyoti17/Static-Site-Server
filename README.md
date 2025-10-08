@@ -2,7 +2,7 @@
 
 This project demonstrates the process of setting up a remote Linux server on AWS EC2, configuring it with an Nginx web server, and deploying a simple static website using a Bash script with `scp`.
 
-This project was completed as part of the [DevOps Projects collection on roadmap.sh](https://roadmap.sh/projects/static-site-server).
+This project was completed as part of the - > https://roadmap.sh/projects/static-site-server
 
 
 ---
